@@ -3,6 +3,7 @@
     imports = with self.modules.nixos; [
       umbriel
       noctalia
+      luciole
     ];
   };
 

@@ -1,4 +1,19 @@
 { inputs, ... }: {
+  flake.modules.nixos.luciole = { pkgs, ... }: {
+    xdg.portal = {
+      extraPortals = [
+        inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
+      ];
+
+      config.umbriel = {
+        "org.freedesktop.impl.portal.FileChooser" = [
+          "luciole"
+          "gtk"
+        ];
+      };
+    };
+  };
+
   flake.modules.homeManager.luciole = { ... }: {
     imports = [
       inputs.luciole.homeModules.default

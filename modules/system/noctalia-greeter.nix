@@ -1,4 +1,4 @@
-{ ... }: {
+{ inputs, ... }: {
   flake.modules.nixos.noctalia-greeter =
     { pkgs, ... }:
     let
@@ -6,17 +6,21 @@
       user = import ../_values/user.nix;
     in
     {
+      imports = [
+        inputs.noctalia-greeter.nixosModules.default
+      ];
+
       services.displayManager.noctalia-greeter = {
         enable = true;
         settings = {
-          cursor.size = cursor.size;
+          cursor = {
+            theme = cursor.name;
+            size = cursor.size;
+            path = cursor.package;
+          };
           keyboard.layout = "us";
         };
-        cursorTheme = {
-          package = cursor.package;
-          name = cursor.name;
-        };
-        passwordlessSyncUsers = [ user.username ];
+        passwordless-sync-users = [ user.username ];
       };
     };
 }

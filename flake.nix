@@ -18,6 +18,10 @@
     };
 
     noctalia.url = "github:noctalia-dev/noctalia";
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     umbriel.url = "github:noctalia-dev/umbriel";
     luciole.url = "github:noctalia-dev/luciole";
     phoenyx-wallpapers.url = "github:ulfurloyd/phoenyx-wallpapers";

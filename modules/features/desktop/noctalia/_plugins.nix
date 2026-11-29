@@ -13,7 +13,8 @@ in
       "icefish/phone-connect"
       "gustav0ar/drive-health"
       "tmelik/system-monitor"
-    ];
+      "lowcache/dropkitty"
+   ];
   };
   programs.noctalia.settings.plugin_settings = {
     "noctalia/bitwarden".server_url = "https://vaultwarden.phoenyxlab.xyz";
@@ -23,5 +24,9 @@ in
     };
     "noctalia/wallhaven".download_dir = "${user.homeDirectory}/Projects/phoenyx-wallpapers/wallpapers";
     "noctalia/screen_recorder".frame_rate = 30;
+    "lowcache/dropkitty" = {
+      hide_on_focus_loss = false;
+      opacity = 0.6;
+    };
   };
 }

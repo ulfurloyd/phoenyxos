@@ -82,5 +82,8 @@
     "Mod+Shift+F12" = "spawn noctalia msg screenshot-fullscreen";
     "Mod+Ctrl+F12" = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle";
     "Mod+Tab" = "spawn noctalia msg window-switcher";
+    "Mod+Shift+Return" = "spawn ~/.local/state/noctalia/plugins/materialized/community/dropkitty/bin/dropkitty toggle";
+    "Mod+Control+Return" = "spawn ~/.local/state/noctalia/plugins/materialized/community/dropkitty/bin/dropkitty position";
+    "Mod+Alt+Return" = "spawn ~/.local/state/noctalia/plugins/materialized/community/dropkitty/bin/dropkitty size";
   };
 }

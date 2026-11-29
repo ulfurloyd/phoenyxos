@@ -28,6 +28,7 @@ in
     "lowcache/dropkitty" = {
       hide_on_focus_loss = false;
       opacity = 0.6;
+      size = "full";
     };
   };
 }

@@ -24,5 +24,8 @@
     action = "overview-open";
   };
 
-  programs.umbriel.settings.include.optional.files = [ "noctalia.toml" ];
+  programs.umbriel.settings.include.optional.files = [
+    "noctalia.toml"
+    "noctalia-shaders.toml"
+  ];
 }

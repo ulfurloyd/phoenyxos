@@ -14,6 +14,7 @@ in
       "gustav0ar/drive-health"
       "tmelik/system-monitor"
       "lowcache/dropkitty"
+      "barrulus/umbriel-shaders"
    ];
   };
   programs.noctalia.settings.plugin_settings = {

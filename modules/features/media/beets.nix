@@ -13,19 +13,19 @@
         package = beetsWithLyrics;
 
         settings = {
-          directory = "${user.homeDirectory}/Music";
+          directory = "/media/music";
           library = "${user.homeDirectory}/.local/share/beets/library.db";
 
           plugins = [ "lyrics" ];
 
           import = {
-            move = false;
+            move = true;
             copy = false;
             write = true;
           };
 
           lyrics = {
-            auto = false;
+            auto = true;
             sources = [ "lrclib" ];
             synced = true;
           };

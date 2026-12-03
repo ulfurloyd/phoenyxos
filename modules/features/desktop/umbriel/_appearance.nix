@@ -6,7 +6,7 @@
     corner_radius = 5;
     blur = {
       enabled = true;
-      optimized = true;
+      optimized = false;
       passes = 3;
       radius = 3;
       noise = 0.02;

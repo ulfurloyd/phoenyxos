@@ -2,7 +2,8 @@
   programs.umbriel.settings.window_rule = [
     {
       blur = true;
-      blur_optimized = true;
+      blur_optimized = false;
+      blur_ignore_alpha = 0.2;
     }
     {
       match.app_id = "^dev.noctalia.Noctalia$";

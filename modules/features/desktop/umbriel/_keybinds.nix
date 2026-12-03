@@ -79,6 +79,7 @@
     "Mod+Ctrl+M" = "spawn noctalia msg panel-toggle control-center media";
     "Mod+P" = "spawn noctalia msg panel-toggle session";
     "Mod+F12" = "spawn noctalia msg screenshot-region";
+    "Mod+Alt+F12" = "spawn noctalia msg screenshot-annotate";
     "Mod+Shift+F12" = "spawn noctalia msg screenshot-fullscreen";
     "Mod+Ctrl+F12" = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle";
     "Mod+Tab" = "spawn noctalia msg window-switcher";

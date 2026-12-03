@@ -16,7 +16,10 @@
           directory = "/media/music";
           library = "${user.homeDirectory}/.local/share/beets/library.db";
 
-          plugins = [ "lyrics" ];
+          plugins = [
+            "lyrics"
+            "musicbrainz"
+          ];
 
           import = {
             move = true;

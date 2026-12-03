@@ -15,6 +15,7 @@ in
       "tmelik/system-monitor"
       "lowcache/dropkitty"
       "barrulus/umbriel-shaders"
+      "tadomika_ari/w-engine"
    ];
   };
   programs.noctalia.settings.plugin_settings = {

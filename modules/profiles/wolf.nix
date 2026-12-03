@@ -46,6 +46,8 @@
         feishin
         jq
         heroic
+        linux-wallpaperengine
+        ffmpeg
       ];
 
       home.pointerCursor = {

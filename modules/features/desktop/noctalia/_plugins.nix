@@ -31,5 +31,10 @@ in
       opacity = 0.6;
       size = "full";
     };
+    "tadomika_ari/w-engine" = {
+      grid_columns = 5;
+      w-engine-panel_open_near_click = true;
+      w-engine-panel_placement = "attached";
+    };
   };
 }

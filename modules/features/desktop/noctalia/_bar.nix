@@ -8,6 +8,7 @@
         "date"
         "tray"
         "recorder"
+        "w-engine"
         "phone-connect"
         "weather"
         "volume"

@@ -22,5 +22,6 @@
       show_swap = false;
       type = "tmelik/system-monitor:summary";
     };
+    w-engine.type = "tadomika_ari/w-engine:w-engine-widget";
   };
 }

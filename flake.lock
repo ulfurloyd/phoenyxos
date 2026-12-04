@@ -628,11 +628,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1795969583,
-        "narHash": "sha256-TA+nSC4PY09bRW/ssxcLxu9HHPvWzKL0bUdsUfeZUWA=",
+        "lastModified": 1796144929,
+        "narHash": "sha256-a85cMVmRszkT7y/PHQ8JdTp3xPphWC29QD4gRZCFY0s=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "83b42809fb3b1d25c976c163a6efc8efc992816b",
+        "rev": "d8a0204aa90156442782fbefeb6cb395d960d640",
         "type": "github"
       },
       "original": {

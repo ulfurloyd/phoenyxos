@@ -10,7 +10,7 @@
           "monitor"
           "screen-time"
         ];
-        show_visualizer = false;
+        media.show_visualizer = false;
         width = 900;
       };
       dock = {

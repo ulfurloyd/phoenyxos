@@ -14,7 +14,6 @@
           "battery"
         ];
       };
-      plugin_settings."mindnbytes/nix-status".nixos_configuration = lib.mkForce "hermes";
     };
   };
 }

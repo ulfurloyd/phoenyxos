@@ -9,6 +9,7 @@
         "tray"
         "recorder"
         "w-engine"
+        "awwwall"
         "phone-connect"
         "weather"
         "volume"

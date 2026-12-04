@@ -709,11 +709,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1794412091,
-        "narHash": "sha256-oZlA8U31jHe+X+1jzqj0gIppHVtBS5IOE8oiQpMq/yY=",
+        "lastModified": 1796394866,
+        "narHash": "sha256-7hgpT12gne+WoS8aFmXTbp+B5CKUhGz9VFjw26w5bM4=",
         "owner": "ulfurloyd",
         "repo": "phoenyx-wallpapers",
-        "rev": "f8169ad6ee3a6d239a28266ba48d0e87ddbb8478",
+        "rev": "2db15b7cf1575cea15e24a90f37147019211bfb4",
         "type": "github"
       },
       "original": {

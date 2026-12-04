@@ -13,7 +13,6 @@
     };
     weather.show_condition = false;
     phone-connect.type = "icefish/phone-connect:bar";
-    nix-status.type = "mindnbytes/nix-status:status";
     recorder.type = "noctalia/screen_recorder:recorder";
     sys-summary = {
       show_gpu_temperature = "off";
@@ -23,5 +22,6 @@
       type = "tmelik/system-monitor:summary";
     };
     w-engine.type = "tadomika_ari/w-engine:w-engine-widget";
+    awwwall.type = "0lucasmatheus/awwwall:toggle";
   };
 }

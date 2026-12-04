@@ -48,6 +48,7 @@
         heroic
         linux-wallpaperengine
         ffmpeg
+        awww
       ];
 
       home.pointerCursor = {

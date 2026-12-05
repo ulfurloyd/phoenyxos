@@ -73,6 +73,7 @@
     "Mod+D" = "spawn noctalia msg panel-toggle control-center";
     "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications";
     "Mod+Ctrl+W" = "spawn noctalia msg panel-toggle wallpaper";
+    "Mod+Alt+W" = "spawn noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel";
     "Mod+Ctrl+N" = "spawn noctalia msg notification-dnd-toggle";
     "Mod+Ctrl+C" = "spawn noctalia msg panel-toggle clipboard";
     "Mod+Ctrl+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser";

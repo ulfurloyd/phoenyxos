@@ -10,6 +10,7 @@
     scrolling = {
       default_extent_fraction = 0.5;
       center_underfull_strip = true;
+      scroll_step = 60;
     };
   };
 }

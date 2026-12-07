@@ -21,7 +21,7 @@
   programs.umbriel.settings.hot_corners.top_left = {
     enabled = true;
     delay_ms = 500;
-    action = "overview-open";
+    action = "overview-toggle spread";
   };
 
   programs.umbriel.settings.include.optional.files = [

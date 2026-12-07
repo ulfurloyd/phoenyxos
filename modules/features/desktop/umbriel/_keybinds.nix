@@ -8,7 +8,7 @@
     "Mod+W" = "window-close";
     "Mod+Shift+Slash" = "cheatsheet-toggle";
     "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
-    "Mod+O" = "overview-toggle";
+    "Mod+Q" = "overview-toggle spread";
     "Mod+E" = "spawn emacsclient --create-frame";
     "Mod+B" = "spawn wlr-which-key";
 

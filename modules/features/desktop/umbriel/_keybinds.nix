@@ -5,6 +5,8 @@
     "Mod+R" = "window-cycle-primary-extent";
     "Mod+Equal" = "window-modify-primary-extent +0.05";
     "Mod+Minus" = "window-modify-primary-extent -0.05";
+    "Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.05";
+    "Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.05";
     "Mod+F" = "window-toggle-maximize";
     "Mod+M" = "window-toggle-fullscreen";
     "Mod+W" = "window-close";

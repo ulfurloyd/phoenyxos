@@ -17,6 +17,14 @@
         height = 600;
       };
     }
+    {
+      match.app_id = "^dev.noctalia.luciole-chooser$";
+      default_floating = true;
+      default_floating_size_px = {
+        width = 1280;
+        height = 720;
+      };
+    }
   ];
 
   programs.umbriel.settings.layer_rule = [

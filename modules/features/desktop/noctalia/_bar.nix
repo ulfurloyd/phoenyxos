@@ -19,9 +19,10 @@
         "sys-summary"
       ];
 
-      margin_ends = 10;
+      concave_edge_corners = false;
+      margin_ends = 0;
       position = "top";
-      radius = 15;
+      radius = 0;
       scale = 1.0;
 
       start = [

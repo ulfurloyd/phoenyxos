@@ -6,6 +6,7 @@
     corner_radius = 5;
     blur = {
       enabled = true;
+      client_requests = false;
       optimized = false;
       passes = 3;
       radius = 3;

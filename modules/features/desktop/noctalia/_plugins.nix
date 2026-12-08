@@ -33,8 +33,14 @@ in
       w-engine-panel_open_near_click = true;
       w-engine-panel_placement = "attached";
     };
-    "ashmitw/wallpaper-station".library_folders = [
-      "~/Wallpapers"
-    ];
+    "ashmitw/wallpaper-station" = {
+      convert_output_folder = "/home/wolf/Projects/phoenyx-wallpapers/wallpapers";
+      library_folders = [
+        "~/Wallpapers"
+      ];
+      notify_on_change = true;
+      pause_gifs_fullscreen = true;
+      save_folder = "/home/wolf/Projects/phoenyx-wallpapers/wallpapers";
+    };
   };
 }

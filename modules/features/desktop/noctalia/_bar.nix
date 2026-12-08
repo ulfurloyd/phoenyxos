@@ -9,7 +9,7 @@
         "tray"
         "recorder"
         "w-engine"
-        "awwwall"
+        "wallpaper-station"
         "phone-connect"
         "weather"
         "volume"

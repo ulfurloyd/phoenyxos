@@ -49,6 +49,7 @@
         linux-wallpaperengine
         ffmpeg
         awww
+        python3
       ];
 
       home.pointerCursor = {

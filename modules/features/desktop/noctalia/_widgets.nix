@@ -22,6 +22,6 @@
       type = "tmelik/system-monitor:summary";
     };
     w-engine.type = "tadomika_ari/w-engine:w-engine-widget";
-    awwwall.type = "0lucasmatheus/awwwall:toggle";
+    wallpaper-station.type = "ashmitw/wallpaper-station:widget";
   };
 }

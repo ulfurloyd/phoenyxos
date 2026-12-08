@@ -1,5 +1,5 @@
 { inputs, ... }: {
-  flake.modules.nixos.noctalia = {
+  flake.modules.nixos.noctalia = { ... }: {
     imports = [
       inputs.noctalia.nixosModules.default
     ];
@@ -10,7 +10,7 @@
     };
   };
 
-  flake.modules.homeManager.noctalia = {
+  flake.modules.homeManager.noctalia = { ... }: {
     imports = [
       inputs.noctalia.homeModules.default
 

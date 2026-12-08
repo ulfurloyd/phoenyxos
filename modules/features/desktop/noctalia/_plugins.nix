@@ -16,7 +16,7 @@ in
       "lowcache/dropkitty"
       "barrulus/umbriel-shaders"
       "tadomika_ari/w-engine"
-      "0lucasmatheus/awwwall"
+      "ashmitw/wallpaper-station"
    ];
   };
   programs.noctalia.settings.plugin_settings = {
@@ -33,5 +33,8 @@ in
       w-engine-panel_open_near_click = true;
       w-engine-panel_placement = "attached";
     };
+    "ashmitw/wallpaper-station".library_folders = [
+      "~/Wallpapers"
+    ];
   };
 }

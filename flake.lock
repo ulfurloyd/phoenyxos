@@ -709,12 +709,12 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1796732358,
+        "lastModified": 1796740146,
         "lfs": true,
-        "narHash": "sha256-yZV31M38zocUeI2lhFWLdKJAvQ3sqw0M6ytFf/SrJ5c=",
+        "narHash": "sha256-6r0PV8mkMp60qSB5Zerh2svpZHSzAwdeNhKOd3Sg0VE=",
         "ref": "main",
-        "rev": "39036ab7184af8217ae68a866ddb68af79d0aa85",
-        "revCount": 25,
+        "rev": "649da47d56e63a24a8f4dbeb484984ad4cb766f1",
+        "revCount": 26,
         "type": "git",
         "url": "https://github.com/ulfurloyd/phoenyx-wallpapers"
       },

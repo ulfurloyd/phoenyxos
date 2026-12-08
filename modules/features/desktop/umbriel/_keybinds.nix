@@ -82,7 +82,6 @@
     "Mod+Alt+W" = "spawn noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel";
     "Mod+Ctrl+N" = "spawn noctalia msg notification-dnd-toggle";
     "Mod+Ctrl+C" = "spawn noctalia msg panel-toggle clipboard";
-    "Mod+Ctrl+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser";
     "Mod+Ctrl+M" = "spawn noctalia msg panel-toggle control-center media";
     "Mod+P" = "spawn noctalia msg panel-toggle session";
     "Mod+F12" = "spawn noctalia msg screenshot-region";

@@ -6,7 +6,6 @@ in
     enabled = [
       "noctalia/translator"
       "noctalia/screen_recorder"
-      "noctalia/wallhaven"
       "noctalia/kaomoji"
       "noctalia/mpvpaper"
       "noctalia/bitwarden"
@@ -21,7 +20,6 @@ in
   };
   programs.noctalia.settings.plugin_settings = {
     "noctalia/bitwarden".server_url = "https://vaultwarden.phoenyxlab.xyz";
-    "noctalia/wallhaven".download_dir = "${user.homeDirectory}/Projects/phoenyx-wallpapers/wallpapers";
     "noctalia/screen_recorder".frame_rate = 30;
     "lowcache/dropkitty" = {
       hide_on_focus_loss = false;

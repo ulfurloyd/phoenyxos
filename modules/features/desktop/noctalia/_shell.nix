@@ -7,7 +7,7 @@
     {
       avatar_path = "${user.homeDirectory}/Pictures/pfp/Midra.jpg";
       font_family = fonts.sans.name;
-      umbriel_overview_type_to_launch_enabled = true;
+      umbriel_overview_type_to_launch_enabled = false;
       umbriel_audio_provider_enabled = true;
       greeter_sync.auto_sync = true;
       polkit_agent = true;

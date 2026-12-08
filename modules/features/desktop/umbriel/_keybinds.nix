@@ -16,26 +16,28 @@
     "Mod+E" = "spawn emacsclient --create-frame";
     "Mod+B" = "spawn wlr-which-key";
 
-    "Mod+1" = "workspace-switch 一";
-    "Mod+2" = "workspace-switch 二";
-    "Mod+3" = "workspace-switch 三";
-    "Mod+4" = "workspace-switch 四";
-    "Mod+5" = "workspace-switch 五";
-    "Mod+6" = "workspace-switch 六";
-    "Mod+7" = "workspace-switch 七";
-    "Mod+8" = "workspace-switch 八";
-    "Mod+9" = "workspace-switch 九";
+    "Mod+1" = "workspace-switch --index 1";
+    "Mod+2" = "workspace-switch --index 2";
+    "Mod+3" = "workspace-switch --index 3";
+    "Mod+4" = "workspace-switch --index 4";
+    "Mod+5" = "workspace-switch --index 5";
+    "Mod+6" = "workspace-switch --index 6";
+    "Mod+7" = "workspace-switch --index 7";
+    "Mod+8" = "workspace-switch --index 8";
+    "Mod+9" = "workspace-switch --index 9";
 
-    "Mod+Shift+1" = "window-move-to-workspace 一";
-    "Mod+Shift+2" = "window-move-to-workspace 二";
-    "Mod+Shift+3" = "window-move-to-workspace 三";
-    "Mod+Shift+4" = "window-move-to-workspace 四";
-    "Mod+Shift+5" = "window-move-to-workspace 五";
-    "Mod+Shift+6" = "window-move-to-workspace 六";
-    "Mod+Shift+7" = "window-move-to-workspace 七";
-    "Mod+Shift+8" = "window-move-to-workspace 八";
-    "Mod+Shift+9" = "window-move-to-workspace 九";
+    "Mod+Shift+1" = "window-move-to-workspace --index 1";
+    "Mod+Shift+2" = "window-move-to-workspace --index 2";
+    "Mod+Shift+3" = "window-move-to-workspace --index 3";
+    "Mod+Shift+4" = "window-move-to-workspace --index 4";
+    "Mod+Shift+5" = "window-move-to-workspace --index 5";
+    "Mod+Shift+6" = "window-move-to-workspace --index 6";
+    "Mod+Shift+7" = "window-move-to-workspace --index 7";
+    "Mod+Shift+8" = "window-move-to-workspace --index 8";
+    "Mod+Shift+9" = "window-move-to-workspace --index 9";
 
+    "Mod+U" = "workspace-next";
+    "Mod+I" = "workspace-previous";
     "Mod+Shift+U" = "window-move-to-workspace-next";
     "Mod+Shift+I" = "window-move-to-workspace-previous";
     "Mod+Shift+H" = "column-move-left";

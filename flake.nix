@@ -22,7 +22,7 @@
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    umbriel.url = "github:noctalia-dev/umbriel";
+    umbriel.url = "github:noctalia-dev/umbriel/v1.0.0";
     luciole.url = "github:noctalia-dev/luciole";
     phoenyx-wallpapers.url = "git+https://github.com/ulfurloyd/phoenyx-wallpapers?ref=main&lfs=1";
     helium = {

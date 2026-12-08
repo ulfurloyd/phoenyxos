@@ -709,17 +709,20 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1796717460,
-        "narHash": "sha256-fftBoi5YzvUe3f/kmTixrXer+J00EnLMe7EtMsaaRiI=",
-        "owner": "ulfurloyd",
-        "repo": "phoenyx-wallpapers",
-        "rev": "4c2c5006d0d06446da03d2ba45300977a48b898e",
-        "type": "github"
+        "lastModified": 1796732358,
+        "lfs": true,
+        "narHash": "sha256-yZV31M38zocUeI2lhFWLdKJAvQ3sqw0M6ytFf/SrJ5c=",
+        "ref": "main",
+        "rev": "39036ab7184af8217ae68a866ddb68af79d0aa85",
+        "revCount": 25,
+        "type": "git",
+        "url": "https://github.com/ulfurloyd/phoenyx-wallpapers"
       },
       "original": {
-        "owner": "ulfurloyd",
-        "repo": "phoenyx-wallpapers",
-        "type": "github"
+        "lfs": true,
+        "ref": "main",
+        "type": "git",
+        "url": "https://github.com/ulfurloyd/phoenyx-wallpapers"
       }
     },
     "root": {

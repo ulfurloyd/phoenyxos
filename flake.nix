@@ -24,7 +24,7 @@
     };
     umbriel.url = "github:noctalia-dev/umbriel";
     luciole.url = "github:noctalia-dev/luciole";
-    phoenyx-wallpapers.url = "github:ulfurloyd/phoenyx-wallpapers";
+    phoenyx-wallpapers.url = "git+https://github.com/ulfurloyd/phoenyx-wallpapers?ref=main&lfs=1";
     helium = {
       url = "github:schembriaiden/helium-browser-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";

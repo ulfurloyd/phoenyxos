@@ -4,12 +4,13 @@
     notifications.capsule = false;
     workspaces = {
       font_scale = 1.25;
-      hide_when_empty = true;
+      hide_when_empty = false;
       label_source = "name";
       max_label_chars = 1;
-      show_labels = true;
+      pill_scale = 0.6;
+      show_labels = false;
       show_tooltip = false;
-      style = "minimal";
+      style = "regular";
     };
     weather.show_condition = false;
     phone-connect.type = "icefish/phone-connect:bar";

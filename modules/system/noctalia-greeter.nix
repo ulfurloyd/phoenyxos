@@ -13,6 +13,13 @@
       services.displayManager.noctalia-greeter = {
         enable = true;
         settings = {
+          appearance.hide_logo = true;
+
+          clock = {
+            enabled = true;
+            position = "bottom-center";
+          };
+
           cursor = {
             theme = cursor.name;
             size = cursor.size;

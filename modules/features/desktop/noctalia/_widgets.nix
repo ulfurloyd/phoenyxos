@@ -6,11 +6,12 @@
       font_scale = 1.25;
       hide_when_empty = false;
       label_source = "name";
-      max_label_chars = 1;
+      max_label_chars = 5;
       pill_scale = 0.6;
-      show_labels = false;
+      separator = "|";
+      show_labels = true;
       show_tooltip = false;
-      style = "regular";
+      style = "minimal";
     };
     weather.show_condition = false;
     phone-connect.type = "icefish/phone-connect:bar";

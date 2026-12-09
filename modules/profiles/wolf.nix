@@ -50,7 +50,6 @@
         ffmpeg
         awww
         python3
-        tuios
       ];
 
       home.pointerCursor = {

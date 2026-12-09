@@ -24,10 +24,25 @@
         sops
       ];
 
-      nix.settings.experimental-features = [
-        "nix-command"
-        "flakes"
-      ];
+      nix.settings = {
+        experimental-features = [
+          "nix-command"
+          "flakes"
+        ];
+        substituters = [
+          "https://cache.nixos.org"
+          "https://noctalia.cachix.org"
+          "https://ezkea.cachix.org"
+        ];
+        trusted-public-keys = [
+          "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+          "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI="
+        ];
+        trusted-users = [
+          "root"
+          "@wheel"
+        ];
+      };
 
       # boot
       boot.loader.systemd-boot = {

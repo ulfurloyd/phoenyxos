@@ -29,6 +29,11 @@
             owner = user.username;
             mode = "0400";
           };
+          comin-discord-webhook = {
+            sopsFile = ../../secrets/comin-discord-webhook;
+            format = "binary";
+            mode = "0400";
+          };
         };
       };
     };

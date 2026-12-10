@@ -22,7 +22,7 @@
           "anime-game-launcher"
         ];
         auto_hide = false;
-        smart_auto_hide = true; 
+        smart_auto_hide = true;
         icon_size = 40;
         launcher_position = "end";
         reserve_space = false;

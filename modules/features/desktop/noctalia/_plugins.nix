@@ -16,7 +16,7 @@ in
       "barrulus/umbriel-shaders"
       "tadomika_ari/w-engine"
       "ashmitw/wallpaper-station"
-   ];
+    ];
   };
   programs.noctalia.settings.plugin_settings = {
     "noctalia/bitwarden".server_url = "https://vaultwarden.phoenyxlab.xyz";

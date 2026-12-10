@@ -17,19 +17,20 @@
         "umbriel"
       ];
       community_ids = [
-        "feishin"
-        "pywalfox"
+        "bat"
+        "chromium-based"
         "discord"
-        "gimp"
-        "neovim"
-        "steam"
         "fastfetch"
+        "fcitx5"
+        "feishin"
+        "gimp"
+        "lazygit"
+        "neovim"
+        "pywalfox"
+        "steam"
+        "yazi"
         "zathura"
         "zellij"
-        "fcitx5"
-        "bat"
-        "lazygit"
-        "yazi"
       ];
       user = {
         terminal-sequences = {

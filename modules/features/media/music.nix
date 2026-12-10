@@ -1,8 +1,10 @@
 { ... }: {
-  flake.modules.homeManager.music = { pkgs, ... }:
+  flake.modules.homeManager.music =
+    { pkgs, ... }:
     let
-      tomlFormat = pkgs.formats.toml {};
-    in {
+      tomlFormat = pkgs.formats.toml { };
+    in
+    {
       services.mpd = {
         enable = true;
         musicDirectory = "/media/music";

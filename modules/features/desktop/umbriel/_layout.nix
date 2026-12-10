@@ -13,4 +13,11 @@
       scroll_step = 60;
     };
   };
+
+  programs.umbriel.settings.scratchpad = [
+    {
+      name = "scratch";
+      layout.mode = "scrolling";
+    }
+  ];
 }

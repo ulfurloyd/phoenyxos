@@ -12,7 +12,6 @@ in
       "icefish/phone-connect"
       "gustav0ar/drive-health"
       "tmelik/system-monitor"
-      "lowcache/dropkitty"
       "barrulus/umbriel-shaders"
       "tadomika_ari/w-engine"
       "ashmitw/wallpaper-station"
@@ -21,11 +20,6 @@ in
   programs.noctalia.settings.plugin_settings = {
     "noctalia/bitwarden".server_url = "https://vaultwarden.phoenyxlab.xyz";
     "noctalia/screen_recorder".frame_rate = 30;
-    "lowcache/dropkitty" = {
-      hide_on_focus_loss = false;
-      opacity = 0.6;
-      size = "full";
-    };
     "tadomika_ari/w-engine" = {
       grid_columns = 5;
       w-engine-panel_open_near_click = true;

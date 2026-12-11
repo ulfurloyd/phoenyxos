@@ -50,6 +50,7 @@
         ffmpeg
         awww
         python3
+        slurp
       ];
 
       home.pointerCursor = {

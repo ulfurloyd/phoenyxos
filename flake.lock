@@ -296,11 +296,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796682503,
-        "narHash": "sha256-P4XXChfC45ZzxcJGYCdhxKPn7JCNRvmz7CdWS0Srdps=",
+        "lastModified": 1796756614,
+        "narHash": "sha256-pwkamaRlS2lX5zfYu0T7N0bxK9PqIXFIp/axXTCGH1c=",
         "owner": "HalFrgrd",
         "repo": "flyline",
-        "rev": "419ff4181a7f4c32bc9e58d84281e5f36a6b1f7e",
+        "rev": "b0ec499bc0bd28221cfc58ed3ab40bf6817f5484",
         "type": "github"
       },
       "original": {

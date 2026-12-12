@@ -45,7 +45,7 @@
       };
     };
     openmw-nix = {
-      url = "github:syhretsit/openmw-nix";
+      url = "git+https://codeberg.org/PopeRigby/openmw-nix.git";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     aagl = {

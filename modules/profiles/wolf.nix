@@ -32,6 +32,7 @@
         mo2-lint
         music
         ratune
+        openmw
       ];
 
       home.packages = with pkgs; [

@@ -31,6 +31,7 @@
         ssh
         mo2-lint
         music
+        ratune
       ];
 
       home.packages = with pkgs; [

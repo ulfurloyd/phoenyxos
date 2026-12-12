@@ -34,6 +34,12 @@
             format = "binary";
             mode = "0400";
           };
+          ratune-password = {
+            sopsFile = ../../secrets/ratune;
+            format = "binary";
+            group = "users";
+            mode = "0440";
+          };
         };
       };
     };

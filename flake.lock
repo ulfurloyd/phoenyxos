@@ -741,6 +741,26 @@
         "url": "https://codeberg.org/PopeRigby/openmw-nix.git"
       }
     },
+    "openmw-tools-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797087895,
+        "narHash": "sha256-fh6molo+iMdubMTvo8f3BCjvcMtOfTrdFgtB+fQjol4=",
+        "owner": "ulfurloyd",
+        "repo": "openmw-tools-nix",
+        "rev": "f1555f6ae411572660b4032ab4250d4789704be0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ulfurloyd",
+        "repo": "openmw-tools-nix",
+        "type": "github"
+      }
+    },
     "phoenyx-wallpapers": {
       "inputs": {
         "nixpkgs": "nixpkgs_8"
@@ -799,6 +819,7 @@
         "noctalia-greeter": "noctalia-greeter",
         "nvf": "nvf",
         "openmw-nix": "openmw-nix",
+        "openmw-tools-nix": "openmw-tools-nix",
         "phoenyx-wallpapers": "phoenyx-wallpapers",
         "ratune": "ratune",
         "sops-nix": "sops-nix",

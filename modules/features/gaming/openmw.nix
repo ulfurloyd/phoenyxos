@@ -1,18 +1,24 @@
 { inputs, ... }: {
-  flake.modules.nixos.openmw = { pkgs, ... }: {
-    environment.systemPackages = [
-      pkgs.openmw
-      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.gocoverify
-      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.lumenaire
-      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.openmw-validator
-      inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system}.wraithguard-toolkit
-      inputs.openmw-nix.packages.${pkgs.stdenv.hostPlatform.system}.momw-configurator
-      inputs.openmw-nix.packages.${pkgs.stdenv.hostPlatform.system}.plox
-      inputs.openmw-nix.packages.${pkgs.stdenv.hostPlatform.system}.delta-plugin
-      inputs.openmw-nix.packages.${pkgs.stdenv.hostPlatform.system}.s3lightfixes
-      inputs.openmw-nix.packages.${pkgs.stdenv.hostPlatform.system}.vfstool
-    ];
-  };
+  flake.modules.nixos.openmw = { pkgs, ... }:
+    let
+      openmw-tools = inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system};
+    in {
+      environment.systemPackages = [
+        pkgs.openmw
+
+        openmw-tools.gocoverify
+        openmw-tools.lumenaire
+        openmw-tools.openmw-validator
+        openmw-tools.wraithguard-toolkit
+        openmw-tools.momw-configurator
+        openmw-tools.plox
+        openmw-tools.delta-plugin
+        openmw-tools.merged-lands
+        openmw-tools.tes3cmd
+        openmw-tools.vfstool
+        openmw-tools.umo
+      ];
+    };
 
   flake.modules.homeManager.openmw = { ... }: {
     imports = [

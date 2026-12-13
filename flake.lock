@@ -806,11 +806,11 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1796873529,
-        "narHash": "sha256-KIeknsH8taZed8m4O81irX5VWyijjIq8Lc26Gv1dQR0=",
+        "lastModified": 1796916884,
+        "narHash": "sha256-7wD9N3WIlBqXxD0SjsbEBQY+thAYSBTkO2SUdDrbRIk=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "211c436f25cc64b1fd2201e0e9c1118e39f9bb21",
+        "rev": "ef5f885bee223efbbd09b5e47d338543b58bfd92",
         "type": "github"
       },
       "original": {

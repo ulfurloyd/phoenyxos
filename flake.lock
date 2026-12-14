@@ -329,11 +329,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796709979,
-        "narHash": "sha256-AKZ3KwVTosmuvWXY9sHU1Q4PVL7KsfyAut7hbF4t1oI=",
+        "lastModified": 1796997796,
+        "narHash": "sha256-Kga2bsrKMprS6ri8yM3NYCXcQRvRUy5DrwyCYWSl9Gk=",
         "owner": "ulfurloyd",
         "repo": "mo2-lint-flake",
-        "rev": "30447ccaccd00c5a938b42a9d434936e2ce5d93d",
+        "rev": "a881e88cc4f201faf548a9b5be5918bb59743188",
         "type": "github"
       },
       "original": {

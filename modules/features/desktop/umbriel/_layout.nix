@@ -19,5 +19,9 @@
       name = "scratch";
       layout.mode = "scrolling";
     }
+    {
+      name = "music";
+      layout.mode = "scrolling";
+    }
   ];
 }

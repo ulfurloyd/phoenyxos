@@ -8,7 +8,7 @@
     "Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.05";
     "Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.05";
     "Mod+F" = "window-toggle-maximize";
-    "Mod+M" = "window-toggle-fullscreen";
+    "Mod+Shift+F" = "window-toggle-fullscreen";
     "Mod+W" = "window-close";
     "Mod+Shift+Slash" = "cheatsheet-toggle";
     "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
@@ -16,6 +16,7 @@
     "Mod+E" = "spawn emacsclient --create-frame";
     "Mod+B" = "spawn wlr-which-key";
     "Mod+S" = "scratchpad-toggle scratch";
+    "Mod+M" = "scratchpad-toggle music";
     "Mod+Shift+S" = "window-move-to-scratchpad scratch";
     "Mod+Control+S" = "window-restore-from-scratchpad scratch";
 

@@ -43,12 +43,6 @@
       default_output = "HDMI-A-1";
       default_maximize = true;
     }
-    {
-      match.app_id = "^feishin$";
-      default_workspace = "music";
-      default_output = "HDMI-A-1";
-      default_maximize = true;
-    }
   ];
 
   programs.umbriel.settings.layer_rule = [

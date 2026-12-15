@@ -26,11 +26,6 @@
       home_output = "HDMI-A-1";
       order = 2;
     }
-    {
-      name = "music";
-      home_output = "HDMI-A-1";
-      order = 3;
-    }
   ];
 
   programs.umbriel.settings.workspaces.back_and_forth = true;

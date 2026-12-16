@@ -33,10 +33,14 @@
           "https://cache.nixos.org"
           "https://noctalia.cachix.org"
           "https://ezkea.cachix.org"
+          "https://nvf.cachix.org"
+          "https://doom-emacs-unstraightened.cachix.org"
         ];
         trusted-public-keys = [
           "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
           "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI="
+          "nvf.cachix.org-1:GMQWiUhZ6ux9D5CvFFMwnc2nFrUHTeGaXRlVBXo+naI="
+          "doom-emacs-unstraightened.cachix.org-1:O5oOlRPnmQEvVaFyuMTmthCEooHbrg54WgSLR07tmg4="
         ];
         trusted-users = [
           "root"

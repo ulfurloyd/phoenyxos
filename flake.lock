@@ -634,11 +634,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797150667,
-        "narHash": "sha256-UrDQeSGeC4Z3xYt2hg4exRJEhfptTTmVl6stA08A//Q=",
+        "lastModified": 1797168273,
+        "narHash": "sha256-3926ViRwixZJJsHz/0Wyh8v/39hlNLM70e2T+oC3x/M=",
         "owner": "ulfurloyd",
         "repo": "openmw-tools-nix",
-        "rev": "ab24623d603a660427cb31de7f0dc14284cb754e",
+        "rev": "2ca788176eded16e57812a90dd578e5e3095875a",
         "type": "github"
       },
       "original": {

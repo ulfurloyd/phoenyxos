@@ -9,6 +9,9 @@
           username = "wolf";
           password_command = "cat /run/secrets/ratune-password";
         };
+        theme = {
+          preset = "terminal";
+        };
       };
     in
       {

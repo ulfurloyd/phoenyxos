@@ -33,6 +33,7 @@
         music
         ratune
         openmw
+        nix-your-shell
       ];
 
       home.packages = with pkgs; [

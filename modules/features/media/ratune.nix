@@ -6,7 +6,7 @@
 
       ratuneTemplate = tomlFormat.generate "ratune-template.toml" {
         server = {
-          url = "https://phoenyxlab.xyz";
+          url = "https://navidrome.phoenyxlab.xyz";
           username = "wolf";
           password_command = "cat /run/secrets/ratune-password";
         };

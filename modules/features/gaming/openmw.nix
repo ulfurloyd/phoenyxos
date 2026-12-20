@@ -1,8 +1,10 @@
 { inputs, ... }: {
-  flake.modules.nixos.openmw = { pkgs, ... }:
+  flake.modules.nixos.openmw =
+    { pkgs, ... }:
     let
       openmw-tools = inputs.openmw-tools-nix.packages.${pkgs.stdenv.hostPlatform.system};
-    in {
+    in
+    {
       environment.systemPackages = [
         pkgs.openmw
 

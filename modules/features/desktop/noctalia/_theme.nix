@@ -33,6 +33,10 @@
         "zellij"
       ];
       user = {
+        ratune = {
+          input_path = "~/.config/noctalia/templates/ratune.toml";
+          output_path = "~/.config/ratune/config.toml";
+        };
         terminal-sequences = {
           input_path = "~/.config/noctalia/templates/sequences";
           output_path = "~/.cache/terminal-sequences";

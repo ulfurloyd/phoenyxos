@@ -98,11 +98,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797519347,
-        "narHash": "sha256-5asCkH2JAdZZ6KuST6GfGEbjPKo9uwjUBOp7TLLwAUs=",
+        "lastModified": 1797605011,
+        "narHash": "sha256-kczjWamS3NsvUA/YuhAIWmj9hNr4I4VxUn/kkfPsweI=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "43e66482b80239fbd1f5324fcd69ad3459a8de92",
+        "rev": "e7d77cdefef2e72634d2ac10333d4d4b6bd5c6ea",
         "type": "github"
       },
       "original": {
@@ -391,11 +391,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797520306,
-        "narHash": "sha256-u92JP7l3tGVcTcyJ28f+8sq6OmHVzHBul9vyNjLN7s4=",
+        "lastModified": 1797606413,
+        "narHash": "sha256-RxkKZkD3tpJHb55A6HDjz4SPIqBDP5uv53CPs8WFdZk=",
         "owner": "marienz",
         "repo": "nix-doom-emacs-unstraightened",
-        "rev": "84f4cd0931574556c807808a89ffc51b78e2be78",
+        "rev": "4d36ec9477c4b3ebdcce5775ab2c6a2e3ef89040",
         "type": "github"
       },
       "original": {

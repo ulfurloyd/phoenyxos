@@ -9,11 +9,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796845381,
-        "narHash": "sha256-5SmdsBoy8/VXIlS2LsbMJf+tyAdafRggPQnhxKWN1uY=",
+        "lastModified": 1797713119,
+        "narHash": "sha256-zP684IIHBzCjXtwkEnEPVIE1utLe9dr2S6TWidaKhNo=",
         "owner": "ezKEa",
         "repo": "aagl-gtk-on-nix",
-        "rev": "b6f9b8e86cf4f9873ccca269b4271c3ec1743206",
+        "rev": "0688019e81fc1fc7a34534ee72c4adc127e67c04",
         "type": "github"
       },
       "original": {

@@ -15,9 +15,11 @@
       telemetry_enabled = false;
 
       screenshot = {
+        annotate = true;
+        confirm_region = true;
         directory = "${user.homeDirectory}/Pictures/Screenshots";
         filename_pattern = "%Y_%m-%d_%H:%M:%S";
-        confirm_region = true;
+        skip_annotate_on_copy_save = true;
       };
 
       panel = {

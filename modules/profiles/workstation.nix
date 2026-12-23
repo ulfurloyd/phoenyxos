@@ -115,7 +115,7 @@
       environment.systemPackages = with pkgs; [
         vim
         wget
-        xwayland-satellite
+        xwayland
       ];
     };
 }

@@ -2,7 +2,6 @@
   programs.umbriel.settings.general = {
     autostart = [
       "noctalia"
-      "xwayland-satellite"
       "fcitx5 -d --replace"
       "mprisence"
     ];

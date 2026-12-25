@@ -6,8 +6,7 @@
     in
     {
       environment.systemPackages = [
-        pkgs.openmw
-
+        openmw-tools.openmw
         openmw-tools.gocoverify
         openmw-tools.lumenaire
         openmw-tools.openmw-validator

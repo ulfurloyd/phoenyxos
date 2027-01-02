@@ -11,7 +11,7 @@
     "Mod+Shift+F" = "window-toggle-fullscreen";
     "Mod+W" = "window-close";
     "Mod+Shift+Slash" = "cheatsheet-toggle";
-    "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
+    "Mod+Space" = "spawn pollen-msg panel-toggle launcher";
     "Mod+Q" = "overview-toggle spread";
     "Mod+E" = "spawn emacsclient --create-frame";
     "Mod+B" = "spawn wlr-which-key";
@@ -19,6 +19,7 @@
     "Mod+M" = "scratchpad-toggle music";
     "Mod+Shift+S" = "window-move-to-scratchpad scratch";
     "Mod+Control+S" = "window-restore-from-scratchpad scratch";
+    "Mod+Tab" = "window-switcher-open";
 
     "Mod+1" = "workspace-switch --index 1";
     "Mod+2" = "workspace-switch --index 2";
@@ -69,29 +70,27 @@
     "XF86AudioMute" = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle";
     "XF86AudioMicMute" = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle";
 
-    "XF86AudioPlay" = "spawn noctalia msg media toggle";
-    "XF86AudioStop" = "spawn noctalia msg media stop";
-    "XF86AudioPrev" = "spawn noctalia msg media previous";
-    "XF86AudioNext" = "spawn noctalia msg media next";
+    "XF86AudioPlay" = "spawn pollen-msg media-toggle";
+    "XF86AudioStop" = "spawn pollen-msg media-stop";
+    "XF86AudioPrev" = "spawn pollen-msg media-previous";
+    "XF86AudioNext" = "spawn pollen-msg media-next";
 
     # screen brightness
-    "XF86MonBrightnessUp" = "spawn noctalia msg brightness-up";
-    "XF86MonBrightnessDown" = "spawn noctalia msg brightness-down";
+    "XF86MonBrightnessUp" = "spawn pollen-msg brightness-up";
+    "XF86MonBrightnessDown" = "spawn pollen-msg brightness-down";
 
-    # noctalia
-    "Mod+Alt+S" = "spawn noctalia msg settings-toggle";
-    "Mod+D" = "spawn noctalia msg panel-toggle control-center";
-    "Mod+N" = "spawn noctalia msg panel-toggle control-center notifications";
-    "Mod+Ctrl+W" = "spawn noctalia msg panel-toggle ashmitw/wallpaper-station:grid";
-    "Mod+Alt+W" = "spawn noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel";
-    "Mod+Ctrl+N" = "spawn noctalia msg notification-dnd-toggle";
-    "Mod+Ctrl+C" = "spawn noctalia msg panel-toggle clipboard";
-    "Mod+Ctrl+M" = "spawn noctalia msg panel-toggle control-center media";
-    "Mod+P" = "spawn noctalia msg panel-toggle session";
-    "Mod+F12" = "spawn noctalia msg screenshot-region";
-    "Mod+Alt+F12" = "spawn noctalia msg screenshot-annotate";
-    "Mod+Shift+F12" = "spawn noctalia msg screenshot-fullscreen";
-    "Mod+Ctrl+F12" = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle";
-    "Mod+Tab" = "spawn noctalia msg window-switcher";
+    # pollen desktop
+    "Mod+Alt+S" = "spawn pollen-msg settings-toggle";
+    "Mod+D" = "spawn pollen-msg panel-toggle control-center";
+    "Mod+N" = "spawn pollen-msg panel-toggle control-center notifications";
+    "Mod+Ctrl+N" = "spawn pollen-msg notification-dnd-toggle";
+    "Mod+Ctrl+C" = "spawn pollen-msg panel-toggle clipboard";
+    "Mod+Ctrl+M" = "spawn pollen-msg panel-toggle control-center media";
+    "Mod+P" = "spawn pollen-msg panel-toggle session";
+    "Mod+Ctrl+W" = "spawn pollen-msg wallpaper";
+
+    "Mod+F12" = "spawn pollen-msg screenshot-region";
+    "Mod+Shift+F12" = "spawn pollen-msg screenshot-all";
+    "Mod+Ctrl+F12" = "spawn pollen-msg recording-toggle";
   };
 }

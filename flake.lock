@@ -668,6 +668,26 @@
         "url": "https://github.com/ulfurloyd/phoenyx-wallpapers"
       }
     },
+    "pollen": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798856403,
+        "narHash": "sha256-L3u0dzkwy+uNth9D2RVo7v5FpwOyWCWuQyxuo6QklQc=",
+        "owner": "noctalia-dev",
+        "repo": "pollen",
+        "rev": "bdf3d3a38ce0e934a2dd4437a054a87a18befe7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "pollen",
+        "type": "github"
+      }
+    },
     "ratune": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -706,6 +726,7 @@
         "nvf": "nvf",
         "openmw-tools-nix": "openmw-tools-nix",
         "phoenyx-wallpapers": "phoenyx-wallpapers",
+        "pollen": "pollen",
         "ratune": "ratune",
         "sops-nix": "sops-nix",
         "umbriel": "umbriel"

@@ -1,7 +1,8 @@
 { self, ... }: {
   flake.modules.nixos.noctalia-desktop = {
     imports = with self.modules.nixos; [
-      umbriel
+      # umbriel
+      pollen
       noctalia
       luciole
     ];

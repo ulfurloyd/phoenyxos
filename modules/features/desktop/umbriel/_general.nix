@@ -1,7 +1,7 @@
 {
   programs.umbriel.settings.general = {
     autostart = [
-      "noctalia"
+      # "noctalia"
       "fcitx5 -d --replace"
       "mprisence"
     ];

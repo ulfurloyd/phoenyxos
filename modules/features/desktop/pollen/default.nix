@@ -4,6 +4,10 @@
       packages = inputs.pollen.packages.${pkgs.stdenv.hostPlatform.system};
     in
       {
+        imports = [
+          inputs.pollen.nixosModules.pollen-login
+        ];
+
         programs.umbriel = {
           enable = true;
           package = packages.umbriel;
@@ -17,6 +21,8 @@
           pollen-greeter
           pollen-calc
         ];
+
+        services.displayManager.pollen-login.enable = true;
 
         services.displayManager.sessionPackages = [
           packages.pollen-session

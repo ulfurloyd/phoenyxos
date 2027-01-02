@@ -11,7 +11,7 @@
       ];
 
       services.displayManager.noctalia-greeter = {
-        enable = true;
+        enable = false;
         settings = {
           appearance.hide_logo = true;
 

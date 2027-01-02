@@ -675,11 +675,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798856403,
-        "narHash": "sha256-L3u0dzkwy+uNth9D2RVo7v5FpwOyWCWuQyxuo6QklQc=",
+        "lastModified": 1798892831,
+        "narHash": "sha256-6YGybxgiQdg+zFgsrrt4XVMnJ4S7FVQ+DZ4rFlGauPU=",
         "owner": "noctalia-dev",
         "repo": "pollen",
-        "rev": "bdf3d3a38ce0e934a2dd4437a054a87a18befe7a",
+        "rev": "01410146b67006383543351e46a4b796012919f4",
         "type": "github"
       },
       "original": {

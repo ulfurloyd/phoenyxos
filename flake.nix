@@ -18,10 +18,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    pollen = {
-      url = "github:noctalia-dev/pollen";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    pollen.url = "github:noctalia-dev/pollen/cachix";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     noctalia-greeter = {
       url = "github:noctalia-dev/noctalia-greeter/cachix";

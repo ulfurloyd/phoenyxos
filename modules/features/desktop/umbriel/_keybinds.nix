@@ -87,7 +87,7 @@
     "Mod+Ctrl+C" = "spawn pollen-msg panel-toggle clipboard";
     "Mod+Ctrl+M" = "spawn pollen-msg panel-toggle control-center media";
     "Mod+P" = "spawn pollen-msg panel-toggle session";
-    "Mod+Ctrl+W" = "spawn pollen-msg wallpaper";
+    "Mod+Ctrl+W" = "spawn pollen-msg panel-toggle wallpaper";
 
     "Mod+F12" = "spawn pollen-msg screenshot-region";
     "Mod+Shift+F12" = "spawn pollen-msg screenshot-all";
